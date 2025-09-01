@@ -20,8 +20,8 @@ The user journey begins with a simple start screen, followed by role and crisis 
 
 | Start & Role Selection | Crisis Selection & Simulation |
 | :---: | :---: |
-| <img src="https://github.com/sarahf-zh/my-mc/blob/main/project-pics/modelcitizen_screen1.png" alt="Model Citizen start screen" width="400"> | <img src="https://github.com/sarahf-zh/my-mc/blob/main/project-pics/modelcitizen_screen3.png" alt="Choosing a crisis scenario" width="400"> |
-| <img src="https://github.com/sarahf-zh/my-mc/blob/main/project-pics/modelcitizen_screen2.png" alt="Choosing a council member role" width="400"> | <img src="https://github.com/sarahf-zh/my-mc/blob/main/project-pics/modelcitizen_screen4.png" alt="A crisis is incoming" width="400"> |
+| <img src="https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/modelcitizen_screen1.png" alt="Model Citizen start screen" width="400"> | <img src="https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/modelcitizen_screen3.png" alt="Choosing a crisis scenario" width="400"> |
+| <img src="https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/modelcitizen_screen2.png" alt="Choosing a council member role" width="400"> | <img src="https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/modelcitizen_screen4.png" alt="A crisis is incoming" width="400"> |
 
 **Main Simulation View:**
 <p align="center">
@@ -34,7 +34,7 @@ The user journey begins with a simple start screen, followed by role and crisis 
 
 Model Citizens was built using **Google's AI Studio** with a lightweight, event-driven architecture. The system revolves around a central Simulation Core that manages the game state and facilitates turn-based interactions between the generative AI agents.
 
-![Architecture Diagram](https://github.com/sarahf-zh/my-mc/blob/main/project-pics/architecture_diagram.png)
+![Architecture Diagram](https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/architecture_diagram.png)
 
 ---
 
