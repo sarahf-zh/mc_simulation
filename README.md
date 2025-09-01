@@ -25,7 +25,7 @@ The user journey begins with a simple start screen, followed by role and crisis 
 
 **Main Simulation View:**
 <p align="center">
-  <img src="https://github.com/sarahf-zh/my-mc/blob/main/project-pics/modelcitizen_screen5.png" alt="The town council deliberating a crisis" width="800">
+  <img src="https://github.com/sarahf-zh/mc_simulation/blob/main/project-pics/modelcitizen_screen5.png" alt="The town council deliberating a crisis" width="800">
 </p>
 
 ---
