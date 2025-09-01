@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Model Citizens</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        .font-pixel {
+            font-family: 'Press Start 2P', cursive;
+        }
+        @keyframes bounce-slow {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-bounce-slow {
+            animation: bounce-slow 1.5s ease-in-out infinite;
+        }
+
+        /* --- Flood Animation --- */
+        @keyframes rise-water {
+            from { height: 0%; }
+            to { height: 75%; }
+        }
+        .animate-rise-water {
+            animation: rise-water 10s 1s ease-out forwards;
+        }
+        
+        @keyframes lightning {
+            0%, 100% { opacity: 0; }
+            48%, 52% { opacity: 0.7; }
+            53%, 99% { opacity: 0; }
+        }
+        .animate-lightning {
+            animation: lightning 6s ease-in-out infinite;
+        }
+
+        /* --- Homelessness Animation --- */
+        @keyframes flicker-slow {
+            0%, 100% { opacity: 0.6; }
+            20% { opacity: 0.3; }
+            22% { opacity: 0.7; }
+            25% { opacity: 0.4; }
+            50% { opacity: 0.8; }
+            53% { opacity: 0.5; }
+        }
+        .animate-flicker-slow {
+            animation: flicker-slow 2.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+        }
+
+        /* --- Military Jet Crash Animation --- */
+        @keyframes fly-and-crash {
+            0% { transform: translate(-20vw, -10vh) rotate(-15deg) scale(0.9); }
+            100% { transform: translate(120vw, 30vh) rotate(-25deg) scale(0.9); }
+        }
+        .animate-fly-and-crash {
+            animation: fly-and-crash 4s ease-in forwards;
+        }
+        @keyframes explode {
+            0%, 60% { transform: scale(0); opacity: 0.1; }
+            70% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(2.0); opacity: 0; }
+        }
+        .animate-explode {
+            animation: explode 1.5s 2.4s ease-out forwards;
+        }
+        @keyframes smoke-plume {
+            0%, 65% { transform: translateY(0) scale(0); opacity: 0; }
+            100% { transform: translateY(-150px) scale(2); opacity: 0.7; }
+        }
+        .animate-smoke-plume {
+            animation: smoke-plume 6s 2.6s ease-out forwards;
+        }
+
+        /* --- Riot Animation --- */
+        @keyframes riot-light-flash {
+            0%, 48%, 100% {
+                background-color: #ef4444; /* red-500 */
+                box-shadow: 0 0 20px 5px #ef4444, 0 0 35px 10px #ef444466;
+            }
+            50%, 98% {
+                background-color: #3b82f6; /* blue-500 */
+                box-shadow: 0 0 20px 5px #3b82f6, 0 0 35px 10px #3b82f666;
+            }
+        }
+        .animate-riot-light-flash {
+            animation: riot-light-flash 1s ease-in-out infinite;
+        }
+        @keyframes crowd-bob {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-3px); }
+        }
+        .animate-crowd-bob {
+            animation: crowd-bob 2.5s ease-in-out infinite;
+        }
+        @keyframes fire-flicker {
+            0% { transform: scale(1, 1) translateY(0); opacity: 1; }
+            25% { transform: scale(1.1, 0.9) translateY(2px); opacity: 0.8; }
+            50% { transform: scale(0.9, 1.1) translateY(-2px); opacity: 1; }
+            75% { transform: scale(1.05, 1.05) translateY(1px); opacity: 0.9; }
+            100% { transform: scale(1, 1) translateY(0); opacity: 1; }
+        }
+
+        /* --- Pandemic Animation --- */
+        @keyframes green-haze {
+            0%, 100% { opacity: 0.15; }
+            50% { opacity: 0.3; }
+        }
+        .animate-green-haze {
+            animation: green-haze 8s ease-in-out infinite;
+        }
+        @keyframes float-particle {
+            0% { transform: translate(0, 0); opacity: 0; }
+            25% { opacity: 0.7; }
+            75% { opacity: 0.7; }
+            100% { transform: translate(20px, -80px); opacity: 0; }
+        }
+        .animate-float-particle {
+            animation: float-particle 10s linear infinite;
+        }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.10.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
